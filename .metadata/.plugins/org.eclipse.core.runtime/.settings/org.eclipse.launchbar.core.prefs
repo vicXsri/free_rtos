@@ -1,0 +1,13 @@
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/arch=x86_64
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/name=Local
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/os=win32
+configDescList=org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:002_LED_TASK Debug,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:010_BINARYSEMAPHORE,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:001Tasks,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:003_LED_BLOCK_TASK Debug,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:004_LED_BLOCK_TASKDELAY Debug,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:005_LED_BLOCK_TASKNOTIFY Debug,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:006_LED_BLOCK_TASKNOTIFY_ISR,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:007_LED_BLOCK_TASKNOTIFY_ISR_PRIO Debug,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:009_QUEUE_MANAGEMENT Debug
+eclipse.preferences.version=1
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:001Tasks/activeLaunchMode=debug
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:001Tasks/activeLaunchTarget=null\:---
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:002_LED_TASK\ Debug/activeLaunchMode=debug
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:003_LED_BLOCK_TASK\ Debug/activeLaunchMode=debug
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:004_LED_BLOCK_TASKDELAY\ Debug/activeLaunchMode=debug
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:006_LED_BLOCK_TASKNOTIFY_ISR/activeLaunchMode=debug
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:007_LED_BLOCK_TASKNOTIFY_ISR_PRIO\ Debug/activeLaunchMode=run
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:009_QUEUE_MANAGEMENT\ Debug/activeLaunchMode=debug

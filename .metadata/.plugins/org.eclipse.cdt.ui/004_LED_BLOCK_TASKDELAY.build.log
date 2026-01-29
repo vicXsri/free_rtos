@@ -1,0 +1,10 @@
+05:35:27 **** Incremental Build of configuration Debug for project 004_LED_BLOCK_TASKDELAY ****
+make -j12 all 
+arm-none-eabi-size   004_LED_BLOCK_TASKDELAY.elf 
+   text	   data	    bss	    dec	    hex	filename
+  24848	     36	  84500	 109384	  1ab48	004_LED_BLOCK_TASKDELAY.elf
+Finished building: default.size.stdout
+ 
+
+05:35:27 Build Finished. 0 errors, 0 warnings. (took 244ms)
+

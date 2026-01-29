@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;005_LED_BLOCK_TASKNOTIFY/004_LED_BLOCK_TASKDELAY.ioc&apos; to &apos;005_LED_BLOCK_TASKNOTIFY.ioc&apos;" description="Rename resource &apos;004_LED_BLOCK_TASKDELAY.ioc&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="004_LED_BLOCK_TASKDELAY.ioc" name="005_LED_BLOCK_TASKNOTIFY.ioc" stamp="1695045155360" updateReferences="true"/>
+</session>

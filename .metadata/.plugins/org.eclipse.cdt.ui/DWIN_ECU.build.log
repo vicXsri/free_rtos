@@ -1,0 +1,10 @@
+13:08:55 **** Incremental Build of configuration Debug for project DWIN_ECU ****
+make -j12 all 
+arm-none-eabi-size   DWIN_ECU.elf 
+   text	   data	    bss	    dec	    hex	filename
+  18020	     20	   2084	  20124	   4e9c	DWIN_ECU.elf
+Finished building: default.size.stdout
+ 
+
+13:08:55 Build Finished. 0 errors, 0 warnings. (took 343ms)
+

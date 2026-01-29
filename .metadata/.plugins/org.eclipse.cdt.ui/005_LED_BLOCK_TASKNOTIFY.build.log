@@ -1,0 +1,10 @@
+05:35:25 **** Incremental Build of configuration Debug for project 005_LED_BLOCK_TASKNOTIFY ****
+make -j12 all 
+arm-none-eabi-size   005_LED_BLOCK_TASKNOTIFY.elf 
+   text	   data	    bss	    dec	    hex	filename
+  27208	     36	  84524	 111768	  1b498	005_LED_BLOCK_TASKNOTIFY.elf
+Finished building: default.size.stdout
+ 
+
+05:35:25 Build Finished. 0 errors, 0 warnings. (took 245ms)
+

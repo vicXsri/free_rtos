@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;010_BINARYSEMAPHORE/002_LED_TASK.ioc&apos; to &apos;010_BINARYSEMAPHORE.ioc&apos;" description="Rename resource &apos;002_LED_TASK.ioc&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="002_LED_TASK.ioc" name="010_BINARYSEMAPHORE.ioc" stamp="1695201008582" updateReferences="true"/>
+</session>

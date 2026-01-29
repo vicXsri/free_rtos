@@ -1,0 +1,10 @@
+05:34:58 **** Incremental Build of configuration Debug for project 001Tasks ****
+make -j12 all 
+arm-none-eabi-size   001Tasks.elf 
+   text	   data	    bss	    dec	    hex	filename
+  25432	    116	  84828	 110376	  1af28	001Tasks.elf
+Finished building: default.size.stdout
+ 
+
+05:34:58 Build Finished. 0 errors, 0 warnings. (took 250ms)
+

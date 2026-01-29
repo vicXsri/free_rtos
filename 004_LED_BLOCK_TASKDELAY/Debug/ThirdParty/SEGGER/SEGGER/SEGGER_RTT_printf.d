@@ -1,0 +1,6 @@
+ThirdParty/SEGGER/SEGGER/SEGGER_RTT_printf.o: \
+ E:/INNOVATION/FreeRTOS/common/ThirdParty/SEGGER/SEGGER/SEGGER_RTT_printf.c \
+ E:/INNOVATION/FreeRTOS/common/ThirdParty/SEGGER/SEGGER/SEGGER_RTT.h \
+ E:/INNOVATION/FreeRTOS/common/ThirdParty/SEGGER/Config/SEGGER_RTT_Conf.h
+E:/INNOVATION/FreeRTOS/common/ThirdParty/SEGGER/SEGGER/SEGGER_RTT.h:
+E:/INNOVATION/FreeRTOS/common/ThirdParty/SEGGER/Config/SEGGER_RTT_Conf.h:

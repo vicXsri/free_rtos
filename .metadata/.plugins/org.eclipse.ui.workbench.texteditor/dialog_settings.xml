@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="org.eclipse.ui.texteditor.FindReplaceDialog">
+		<item key="selection" value="curr_state"/>
+		<item key="wrap" value="true"/>
+		<item key="casesensitive" value="false"/>
+		<item key="wholeword" value="false"/>
+		<item key="incremental" value="false"/>
+		<item key="isRegEx" value="false"/>
+		<list key="findhistory">
+			<item value="current_state"/>
+			<item value="curr_state"/>
+			<item value="handler_print"/>
+			<item value="msg_inv"/>
+			<item value="vTASK"/>
+			<item value="xTaskHandle"/>
+			<item value="xTaskGetHandle"/>
+			<item value="&#x09;&#x09;t1 = xTaskGetHandle(&quot;Task-1&quot;);"/>
+			<item value="vTaskDelete"/>
+			<item value="configSTACK_DEPTH_TYPE"/>
+			<item value="SEGGER_UART_REC"/>
+			<item value="SEGGER_UART_ini"/>
+			<item value="BUFFER_SIZE"/>
+			<item value="SEGGER_SYSVIEW_RTT_BUFFER_SIZE"/>
+			<item value="prvIdleTask"/>
+		</list>
+		<list key="replacehistory">
+			<item value="curr_state"/>
+			<item value="current_state"/>
+		</list>
+	</section>
+	<section name="org.eclipse.ui.texteditor.FindReplaceDialog_dialogBounds">
+		<item key="DIALOG_X_ORIGIN" value="938"/>
+		<item key="DIALOG_Y_ORIGIN" value="310"/>
+		<item key="DIALOG_WIDTH" value="322"/>
+		<item key="DIALOG_HEIGHT" value="391"/>
+		<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-12|0|0|0|400|0|0|0|1|0|0|5|0|Segoe UI"/>
+	</section>
+</section>

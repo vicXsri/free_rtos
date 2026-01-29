@@ -1,0 +1,13 @@
+/*
+ * FreeRTOSConfig.h
+ *
+ *  Created on: Aug 20, 2023
+ *      Author: work
+ */
+
+#ifndef FREERTOS_INCLUDE_FREERTOSCONFIG_H_
+#define FREERTOS_INCLUDE_FREERTOSCONFIG_H_
+
+
+
+#endif /* FREERTOS_INCLUDE_FREERTOSCONFIG_H_ */

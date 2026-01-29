@@ -1,0 +1,10 @@
+05:35:26 **** Incremental Build of configuration Debug for project 008_FREERTOS_POWERSAVING ****
+make -j12 all 
+arm-none-eabi-size   008_FREERTOS_POWERSAVING.elf 
+   text	   data	    bss	    dec	    hex	filename
+  24272	     36	  84500	 108808	  1a908	008_FREERTOS_POWERSAVING.elf
+Finished building: default.size.stdout
+ 
+
+05:35:26 Build Finished. 0 errors, 0 warnings. (took 244ms)
+
